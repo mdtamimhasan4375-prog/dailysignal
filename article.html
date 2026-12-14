@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Story — DailySignal</title><meta name="description" content="Read the full story on DailySignal.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23b3001b'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Georgia' font-weight='bold'>D</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topstrip"><div class="wrap"><span id="todayDate"></span>
+<span><b>DSEX</b> 6,482.17 <span class="up">▲ 1.24%</span> &nbsp; <b>USD/BDT</b> 119.50 <span class="down">▼ 0.08%</span> &nbsp; <b>Gold</b> $2,914 <span class="up">▲ 0.42%</span></span>
+<span>🌤️ Dhaka 28°C · Chattogram 27°C · Sylhet 25°C</span></div></div>
+<header class="masthead"><div class="wrap">
+<div class="mast-side">Independent since 2016<br>2.4 million readers daily</div>
+<div><a class="wordmark" href="index.html">Daily<span>Signal</span></a><div class="tagline">All the signal. None of the noise.</div></div>
+<div class="mast-side r"><button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+<span id="authSlot" style="display:inline-flex;gap:8px;vertical-align:top;margin-left:6px"></span></div>
+</div></header>
+<nav class="sections"><div class="wrap"><a href="index.html" class="">Front Page</a>
+<a href="live.html" class=""><span class="live-dot"></span>Live</a><a href="section.html?cat=World" class="">World</a><a href="section.html?cat=Politics" class="">Politics</a><a href="section.html?cat=Business" class="">Business</a><a href="section.html?cat=Technology" class="">Technology</a><a href="section.html?cat=Science" class="">Science</a><a href="section.html?cat=Health" class="">Health</a><a href="section.html?cat=Sport" class="">Sport</a><a href="section.html?cat=Culture" class="">Culture</a><a href="section.html?cat=Climate" class="">Climate</a><a href="section.html?cat=Opinion" class="">Opinion</a>
+<span class="sp"></span><a href="authors.html">Authors</a><a href="dashboard.html">My Signal</a></div></nav>
+<div class="ticker"><span class="label">⚡ BREAKING</span><div class="track"><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a></div></div>
+<div id="readbar"></div><main class="article" id="artWrap"></main>
+<section class="wrap band" style="padding-top:0"><div class="sec-head"><div><h2>More on this story</h2></div><a class="btn ghost" href="section.html">All stories →</a></div>
+<div class="grid3" id="related"></div></section>
+<footer><div class="wrap"><div class="cols">
+<div><div class="wordmark" style="text-align:left;color:#fff;font-size:2rem">Daily<span>Signal</span></div>
+<p>Independent journalism, reader-funded since 2016. No proprietor, no paywall games — just reporting you can check.</p>
+<form class="nl-form"><input type="email" placeholder="Email for the 6am briefing" aria-label="Email"><button class="btn" type="submit">Sign up</button></form></div>
+<div><h4>Sections</h4><a href="section.html?cat=World">World</a><a href="section.html?cat=Politics">Politics</a><a href="section.html?cat=Business">Business</a><a href="section.html?cat=Technology">Technology</a><a href="section.html?cat=Science">Science</a><a href="section.html?cat=Health">Health</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="authors.html">Our journalists</a><a href="contact.html">Contact &amp; news tips</a><a href="faq.html">FAQ</a><a href="subscribe.html">Subscribe</a></div>
+<div><h4>Reader</h4><a href="dashboard.html">My Signal dashboard</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="live.html">Live coverage</a><a href="section.html">All stories</a></div>
+</div><div class="base"><span>© 2026 DailySignal Media Ltd. All rights reserved.</span><span>Corrections policy · Ethics code · Privacy · Terms</span></div></div></footer>
+<div class="modal-bg" id="searchModal"><div class="modal"><h2 style="font-family:var(--serif);margin-top:0">Search DailySignal</h2>
+<form id="searchForm" class="searchbar" style="margin:0"><input id="searchInput" placeholder="Try ‘climate’, ‘marathon’, ‘AI’…" aria-label="Search"><button class="btn" type="submit">Search</button></form>
+<p class="small muted" style="margin-top:14px">Popular: <a href="section.html?q=climate">climate</a> · <a href="section.html?q=AI">AI</a> · <a href="section.html?q=cities">cities</a> · <a href="section.html?q=health">health</a></p></div></div>
+<script src="data.js"></script><script src="app.js"></script><script>
+const id=new URLSearchParams(location.search).get('id')||'river-cities';
+const a=DS_ARTICLES.find(x=>x.id===id)||DS_ARTICLES[0];document.title=a.title+' — DailySignal';
+let hist=store.get('history',[]).filter(h=>h!==a.id);hist.unshift(a.id);store.set('history',hist.slice(0,30));
+const liked=()=>store.get('likes',[]).includes(a.id);
+function comments(){return store.get('comments_'+a.id,[{name:'Rahim Uddin',when:'2 hrs ago',text:'This is the clearest explanation I have read on the subject. The reporting from the ground makes all the difference.',likes:34},{name:'Sarah Mitchell',when:'4 hrs ago',text:'Would love a follow-up on what happens next — especially the timeline and who is accountable for delivering it.',likes:18}])}
+function renderComments(){const cs=comments();$('#cList').innerHTML=cs.length?cs.map((c,i)=>`<div class="comment"><span class="avatar">${c.name.split(' ').map(x=>x[0]).join('').slice(0,2)}</span><div style="flex:1"><b>${c.name}</b> <span class="small muted">· ${c.when}</span><p style="margin:5px 0">${c.text}</p><button class="tool" data-like="${i}">👍 ${c.likes}</button></div></div>`).join(''):'<p class="muted">No comments yet — start the conversation.</p>';
+ $$('#cList [data-like]').forEach(b=>b.onclick=()=>{const cs2=comments();cs2[+b.dataset.like].likes++;store.set('comments_'+a.id,cs2);renderComments()})}
+$('#artWrap').innerHTML=`<span class="cat ${a.cat}">${a.cat}</span><h1>${a.title}</h1><p class="stand">${a.stand}</p>
+<div class="byline" style="display:flex;gap:12px;align-items:center"><span class="avatar">${a.author.split(' ').map(x=>x[0]).join('')}</span>
+<span>By <b><a href="authors.html">${a.author}</a></b>, ${a.role}<br>${new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} · Updated ${ago(a.mins)} · ${a.read} min read · ${(a.views/1000).toFixed(1)}k reads</span></div>
+<div class="toolbar">
+<button class="tool ${bookmarks().includes(a.id)?'on':''}" id="bmBtn">${bookmarks().includes(a.id)?'★ Saved':'☆ Save'}</button>
+<button class="tool ${liked()?'on':''}" id="likeBtn">👍 <span id="likeCount">${Math.round(a.views/97)+(liked()?1:0)}</span></button>
+<button class="tool" id="shareBtn">🔗 Copy link</button>
+<span style="flex:1"></span><span class="small muted">Text size</span>
+<button class="tool" id="fontDown">A−</button><button class="tool" id="fontUp">A+</button></div>
+<img class="hero" src="${a.img}" alt="${a.alt}"><div class="caption">${a.alt}. Photograph: DailySignal / Pexels</div>
+<div class="body-text" id="bodyText">${a.body.map((p,i)=>i===2?`<div class="pullquote">“${a.stand.split('.')[0]}.”</div><p>${p}</p>`:`<p>${p}</p>`).join('')}</div>
+<div style="margin:22px 0">${a.tags.map(t=>`<a class="tag" href="section.html?q=${encodeURIComponent(t)}">${t}</a>`).join('')}</div>
+<div class="panel" style="display:flex;gap:16px;align-items:center"><span class="avatar" style="width:58px;height:58px;font-size:1.2rem">${a.author.split(' ').map(x=>x[0]).join('')}</span>
+<div style="flex:1"><b>${a.author}</b> · ${a.role}<p class="muted small" style="margin:3px 0 0">Follow this journalist for updates whenever they publish.</p></div>
+<button class="btn small" id="followBtn">Follow</button></div>
+<h2 style="font-family:var(--serif);margin-top:38px">Comments <span class="muted" id="cCount"></span></h2>
+<p class="small muted">Be kind, be specific, stay on topic. Comments are moderated against our community standards.</p>
+<form id="cForm" class="panel" style="margin-bottom:10px"><div class="field" style="margin-top:0"><label>Your name</label><input id="cName" placeholder="e.g. Alex Rahman"></div>
+<div class="field"><label>Your comment</label><textarea id="cText" rows="3" placeholder="Add to the discussion…"></textarea><div class="err" id="cErr"></div></div>
+<button class="btn" type="submit">Post comment</button></form><div id="cList"></div>`;
+const u=me();if(u)$('#cName').value=u.name;
+function updCount(){$('#cCount').textContent='('+comments().length+')'}renderComments();updCount();
+$('#cForm').onsubmit=e=>{e.preventDefault();const name=$('#cName').value.trim(),text=$('#cText').value.trim(),err=$('#cErr');
+ if(name.length<2||text.length<3){err.textContent='Please add your name and a comment of at least a few words.';err.style.display='block';return}
+ err.style.display='none';const cs=comments();cs.unshift({name,when:'Just now',text:text.replace(/</g,'&lt;'),likes:0});
+ store.set('comments_'+a.id,cs);$('#cText').value='';renderComments();updCount();toast('Comment posted — thanks for joining the discussion 💬')};
+$('#bmBtn').onclick=()=>{let bm=bookmarks();const on=bm.includes(a.id);bm=on?bm.filter(x=>x!==a.id):[...bm,a.id];store.set('bookmarks',bm);
+ $('#bmBtn').textContent=on?'☆ Save':'★ Saved';$('#bmBtn').classList.toggle('on',!on);toast(on?'Removed from saved stories':'Saved to your reading list ★')};
+$('#likeBtn').onclick=()=>{let l=store.get('likes',[]);const on=l.includes(a.id);l=on?l.filter(x=>x!==a.id):[...l,a.id];store.set('likes',l);
+ $('#likeBtn').classList.toggle('on',!on);$('#likeCount').textContent=Math.round(a.views/97)+(!on?1:0);if(!on)toast('Thanks for the appreciation 👍')};
+$('#shareBtn').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);toast('Link copied — share the signal 🔗')}catch(e){toast('Copy this link: '+location.href)}};
+let fs=1.13;const setFs=()=>$('#bodyText').style.fontSize=fs+'rem';
+$('#fontUp').onclick=()=>{fs=Math.min(1.45,fs+.07);setFs()};$('#fontDown').onclick=()=>{fs=Math.max(.95,fs-.07);setFs()};
+let following=store.get('following',[]).includes(a.author);
+const fb=$('#followBtn');fb.textContent=following?'Following ✓':'Follow';
+fb.onclick=()=>{let f=store.get('following',[]);following=!following;f=following?[...f,a.author]:f.filter(x=>x!==a.author);
+ store.set('following',f);fb.textContent=following?'Following ✓':'Follow';toast(following?('Following '+a.author):('Unfollowed '+a.author))};
+addEventListener('scroll',()=>{const h=document.documentElement;$('#readbar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+$('#related').innerHTML=DS_ARTICLES.filter(x=>x.id!==a.id&&(x.cat===a.cat||x.tags.some(t=>a.tags.includes(t)))).concat(DS_ARTICLES.filter(x=>x.id!==a.id)).filter((v,i,arr)=>arr.indexOf(v)===i).slice(0,3).map(artCard).join('');
+bindBookmarks();
+</script></body></html>

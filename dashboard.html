@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Signal — DailySignal</title><meta name="description" content="Your DailySignal dashboard: saved stories, history, subscription and preferences.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23b3001b'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Georgia' font-weight='bold'>D</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topstrip"><div class="wrap"><span id="todayDate"></span>
+<span><b>DSEX</b> 6,482.17 <span class="up">▲ 1.24%</span> &nbsp; <b>USD/BDT</b> 119.50 <span class="down">▼ 0.08%</span> &nbsp; <b>Gold</b> $2,914 <span class="up">▲ 0.42%</span></span>
+<span>🌤️ Dhaka 28°C · Chattogram 27°C · Sylhet 25°C</span></div></div>
+<header class="masthead"><div class="wrap">
+<div class="mast-side">Independent since 2016<br>2.4 million readers daily</div>
+<div><a class="wordmark" href="index.html">Daily<span>Signal</span></a><div class="tagline">All the signal. None of the noise.</div></div>
+<div class="mast-side r"><button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+<span id="authSlot" style="display:inline-flex;gap:8px;vertical-align:top;margin-left:6px"></span></div>
+</div></header>
+<nav class="sections"><div class="wrap"><a href="index.html" class="">Front Page</a>
+<a href="live.html" class=""><span class="live-dot"></span>Live</a><a href="section.html?cat=World" class="">World</a><a href="section.html?cat=Politics" class="">Politics</a><a href="section.html?cat=Business" class="">Business</a><a href="section.html?cat=Technology" class="">Technology</a><a href="section.html?cat=Science" class="">Science</a><a href="section.html?cat=Health" class="">Health</a><a href="section.html?cat=Sport" class="">Sport</a><a href="section.html?cat=Culture" class="">Culture</a><a href="section.html?cat=Climate" class="">Climate</a><a href="section.html?cat=Opinion" class="">Opinion</a>
+<span class="sp"></span><a href="authors.html">Authors</a><a href="dashboard.html">My Signal</a></div></nav>
+<div class="ticker"><span class="label">⚡ BREAKING</span><div class="track"><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a></div></div>
+<main class="wrap"><div class="page-head"><span class="eyebrow">My Signal</span><h1 id="dashTitle">Your dashboard</h1>
+<p class="muted" id="dashSub"></p></div>
+<div id="guestBox" class="panel" style="display:none;text-align:center;padding:44px">
+<h2 style="font-family:var(--serif);margin-top:0">Log in to see your Signal</h2>
+<p class="muted">Saved stories, reading history, followed journalists and your subscription live here.</p>
+<a class="btn" href="login.html">Log in</a> <a class="btn ghost" href="signup.html">Create free account</a></div>
+<div id="dashBox" class="dash-grid" style="display:none">
+<aside class="panel" style="align-self:start"><div style="display:flex;gap:12px;align-items:center;margin-bottom:16px">
+<span class="avatar" id="dashAvatar" style="width:52px;height:52px"></span><div><b id="dashName"></b><br><span class="small muted" id="dashEmail"></span></div></div>
+<nav class="side-menu" id="dashMenu">
+<button data-tab="overview" class="on">🏠 Overview</button><button data-tab="saved">★ Saved stories</button>
+<button data-tab="history">🕘 Reading history</button><button data-tab="following">✍️ Followed journalists</button>
+<button data-tab="subscription">💳 Subscription</button><button data-tab="settings">⚙️ Preferences</button></nav></aside>
+<div><div class="stat-row" id="statRow"></div><div class="panel" id="tabPanel"></div></div>
+</div></main>
+<footer><div class="wrap"><div class="cols">
+<div><div class="wordmark" style="text-align:left;color:#fff;font-size:2rem">Daily<span>Signal</span></div>
+<p>Independent journalism, reader-funded since 2016. No proprietor, no paywall games — just reporting you can check.</p>
+<form class="nl-form"><input type="email" placeholder="Email for the 6am briefing" aria-label="Email"><button class="btn" type="submit">Sign up</button></form></div>
+<div><h4>Sections</h4><a href="section.html?cat=World">World</a><a href="section.html?cat=Politics">Politics</a><a href="section.html?cat=Business">Business</a><a href="section.html?cat=Technology">Technology</a><a href="section.html?cat=Science">Science</a><a href="section.html?cat=Health">Health</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="authors.html">Our journalists</a><a href="contact.html">Contact &amp; news tips</a><a href="faq.html">FAQ</a><a href="subscribe.html">Subscribe</a></div>
+<div><h4>Reader</h4><a href="dashboard.html">My Signal dashboard</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="live.html">Live coverage</a><a href="section.html">All stories</a></div>
+</div><div class="base"><span>© 2026 DailySignal Media Ltd. All rights reserved.</span><span>Corrections policy · Ethics code · Privacy · Terms</span></div></div></footer>
+<div class="modal-bg" id="searchModal"><div class="modal"><h2 style="font-family:var(--serif);margin-top:0">Search DailySignal</h2>
+<form id="searchForm" class="searchbar" style="margin:0"><input id="searchInput" placeholder="Try ‘climate’, ‘marathon’, ‘AI’…" aria-label="Search"><button class="btn" type="submit">Search</button></form>
+<p class="small muted" style="margin-top:14px">Popular: <a href="section.html?q=climate">climate</a> · <a href="section.html?q=AI">AI</a> · <a href="section.html?q=cities">cities</a> · <a href="section.html?q=health">health</a></p></div></div>
+<script src="data.js"></script><script src="app.js"></script><script>
+const u=me();const byId=id=>DS_ARTICLES.find(a=>a.id===id);
+if(!u){$('#guestBox').style.display='block'}else{
+ $('#dashBox').style.display='grid';$('#dashTitle').textContent='Good to see you, '+u.name.split(' ')[0];
+ $('#dashSub').textContent='Member since '+(u.joined||'2026')+' · Here is your newsroom, personalised.';
+ $('#dashAvatar').textContent=u.name.split(' ').map(x=>x[0]).join('');$('#dashName').textContent=u.name;$('#dashEmail').textContent=u.email;
+ function stats(){const sub=store.get('subscription',null);
+  $('#statRow').innerHTML=[[bookmarks().length,'Saved stories'],[store.get('history',[]).length,'Stories read'],
+  [store.get('following',[]).length,'Journalists followed'],[sub?sub.plan:'Free','Current plan']]
+  .map(s=>`<div class="stat"><b>${s[0]}</b><span class="small muted">${s[1]}</span></div>`).join('')}
+ const row=a=>`<div class="row-item"><div><span class="cat ${a.cat}">${a.cat}</span><br><a href="article.html?id=${a.id}" style="font-family:var(--serif);font-weight:700;font-size:1.05rem">${a.title}</a><br><span class="small muted">${a.author} · ${a.read} min read</span></div>
+  <button class="tool" data-remove="${a.id}">Remove</button></div>`;
+ function bindRemove(key){$$('#tabPanel [data-remove]').forEach(b=>b.onclick=()=>{store.set(key,store.get(key,[]).filter(x=>x!==b.dataset.remove));stats();show(current);toast('Removed')})}
+ let current='overview';
+ function show(tab){current=tab;$$('#dashMenu button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));const P=$('#tabPanel');
+  if(tab==='overview'){const rec=DS_ARTICLES.filter(a=>!store.get('history',[]).includes(a.id)).sort((a,b)=>b.views-a.views).slice(0,3);
+   P.innerHTML='<h3 style="font-family:var(--serif);margin-top:0">Picked for you</h3>'+rec.map(row).join('')+
+   '<p class="small muted" style="margin-top:14px">Based on what readers like you finished this week. <a href="section.html" style="text-decoration:underline">Browse everything →</a></p>';bindRemove('bookmarks')}
+  if(tab==='saved'){const list=bookmarks().map(byId).filter(Boolean);
+   P.innerHTML='<h3 style="font-family:var(--serif);margin-top:0">Saved stories</h3>'+(list.length?list.map(row).join(''):'<p class="muted">Nothing saved yet. Tap ☆ on any story and it will wait for you here.</p>');bindRemove('bookmarks')}
+  if(tab==='history'){const list=store.get('history',[]).map(byId).filter(Boolean);
+   P.innerHTML='<h3 style="font-family:var(--serif);margin-top:0">Reading history</h3>'+(list.length?list.map(row).join('')+'<button class="btn small ghost" id="clearHist" style="margin-top:14px">Clear history</button>':'<p class="muted">Stories you open will appear here.</p>');
+   bindRemove('history');const ch=$('#clearHist');if(ch)ch.onclick=()=>{store.set('history',[]);stats();show('history');toast('Reading history cleared')}}
+  if(tab==='following'){const f=store.get('following',[]);
+   P.innerHTML='<h3 style="font-family:var(--serif);margin-top:0">Followed journalists</h3>'+(f.length?f.map(n=>{const au=DS_AUTHORS.find(x=>x.name===n)||{role:'Journalist'};
+    return `<div class="row-item"><div style="display:flex;gap:12px;align-items:center"><span class="avatar">${n.split(' ').map(x=>x[0]).join('')}</span><span><b>${n}</b><br><span class="small muted">${au.role}</span></span></div><button class="tool" data-unfollow="${n}">Unfollow</button></div>`}).join('')
+    :'<p class="muted">You are not following anyone yet. <a href="authors.html" style="text-decoration:underline">Meet the newsroom →</a></p>');
+   $$('#tabPanel [data-unfollow]').forEach(b=>b.onclick=()=>{store.set('following',store.get('following',[]).filter(x=>x!==b.dataset.unfollow));stats();show('following');toast('Unfollowed '+b.dataset.unfollow)})}
+  if(tab==='subscription'){const sub=store.get('subscription',null);
+   P.innerHTML='<h3 style="font-family:var(--serif);margin-top:0">Subscription</h3>'+(sub?
+   `<div class="row-item"><span><b>${sub.plan}</b> · ${sub.cycle}<br><span class="small muted">Since ${sub.since} · $${(+sub.price).toFixed(2)} per ${sub.cycle==='Yearly'?'year':'month'} · ${sub.email}</span></span><span class="cat Business">Active</span></div>
+    <p class="muted">Thank you — your subscription keeps DailySignal independent and free for students.</p>
+    <button class="btn small ghost" id="cancelSub">Cancel subscription</button>`
+   :`<p class="muted">You are on the free plan. Subscribers get unlimited stories, exclusive investigations and the ad-free podcast — and keep our journalism free for everyone else.</p><a class="btn" href="subscribe.html">See plans</a>`);
+   const cs=$('#cancelSub');if(cs)cs.onclick=()=>{store.set('subscription',null);stats();show('subscription');toast('Subscription cancelled — you keep access until the period ends')}}
+  if(tab==='settings'){const prefs=store.get('prefs',{morning:true,breaking:true,weekly:false,comments:true});
+   const sw=(k,label,desc)=>`<div class="row-item"><span><b>${label}</b><br><span class="small muted">${desc}</span></span><span class="switch"><input type="checkbox" data-pref="${k}" ${prefs[k]?'checked':''}><i></i></span></div>`;
+   P.innerHTML='<h3 style="font-family:var(--serif);margin-top:0">Preferences</h3>'+
+   sw('morning','Morning Signal briefing','The five stories that matter, daily at 6am')+
+   sw('breaking','Breaking news alerts','Only genuinely major developments')+
+   sw('weekly','The Week in Review','Our editors’ Sunday long-read selection')+
+   sw('comments','Comment replies','When someone replies to you')+
+   `<div class="field" style="margin-top:22px"><label>Display name</label><input id="setName" value="${u.name}"></div>
+    <button class="btn small" id="saveName">Save changes</button>`;
+   $$('#tabPanel [data-pref]').forEach(c=>c.onchange=()=>{const p=store.get('prefs',{morning:true,breaking:true,weekly:false,comments:true});
+    p[c.dataset.pref]=c.checked;store.set('prefs',p);toast('Preference saved')});
+   $('#saveName').onclick=()=>{const n=$('#setName').value.trim();if(n.length<2){toast('Please enter a name');return}
+    const us=users();const meRec=us.find(x=>x.email===u.email);meRec.name=n;store.set('users',us);
+    $('#dashName').textContent=n;toast('Profile updated ✓')}}}
+ $$('#dashMenu button').forEach(b=>b.onclick=()=>show(b.dataset.tab));stats();show('overview')}
+</script></body></html>

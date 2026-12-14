@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our journalists — DailySignal</title><meta name="description" content="Meet the DailySignal newsroom.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23b3001b'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Georgia' font-weight='bold'>D</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topstrip"><div class="wrap"><span id="todayDate"></span>
+<span><b>DSEX</b> 6,482.17 <span class="up">▲ 1.24%</span> &nbsp; <b>USD/BDT</b> 119.50 <span class="down">▼ 0.08%</span> &nbsp; <b>Gold</b> $2,914 <span class="up">▲ 0.42%</span></span>
+<span>🌤️ Dhaka 28°C · Chattogram 27°C · Sylhet 25°C</span></div></div>
+<header class="masthead"><div class="wrap">
+<div class="mast-side">Independent since 2016<br>2.4 million readers daily</div>
+<div><a class="wordmark" href="index.html">Daily<span>Signal</span></a><div class="tagline">All the signal. None of the noise.</div></div>
+<div class="mast-side r"><button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+<span id="authSlot" style="display:inline-flex;gap:8px;vertical-align:top;margin-left:6px"></span></div>
+</div></header>
+<nav class="sections"><div class="wrap"><a href="index.html" class="">Front Page</a>
+<a href="live.html" class=""><span class="live-dot"></span>Live</a><a href="section.html?cat=World" class="">World</a><a href="section.html?cat=Politics" class="">Politics</a><a href="section.html?cat=Business" class="">Business</a><a href="section.html?cat=Technology" class="">Technology</a><a href="section.html?cat=Science" class="">Science</a><a href="section.html?cat=Health" class="">Health</a><a href="section.html?cat=Sport" class="">Sport</a><a href="section.html?cat=Culture" class="">Culture</a><a href="section.html?cat=Climate" class="">Climate</a><a href="section.html?cat=Opinion" class="">Opinion</a>
+<span class="sp"></span><a href="authors.html">Authors</a><a href="dashboard.html">My Signal</a></div></nav>
+<div class="ticker"><span class="label">⚡ BREAKING</span><div class="track"><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a></div></div>
+<main class="wrap"><div class="page-head"><span class="eyebrow">The newsroom</span><h1>Our journalists</h1>
+<p class="muted" style="max-width:680px">Ninety-four reporters, editors and producers across four bureaus. Follow the bylines you trust and we will surface their work first in your dashboard.</p></div>
+<div class="grid3" id="authorGrid" style="padding:18px 0 30px"></div></main>
+<footer><div class="wrap"><div class="cols">
+<div><div class="wordmark" style="text-align:left;color:#fff;font-size:2rem">Daily<span>Signal</span></div>
+<p>Independent journalism, reader-funded since 2016. No proprietor, no paywall games — just reporting you can check.</p>
+<form class="nl-form"><input type="email" placeholder="Email for the 6am briefing" aria-label="Email"><button class="btn" type="submit">Sign up</button></form></div>
+<div><h4>Sections</h4><a href="section.html?cat=World">World</a><a href="section.html?cat=Politics">Politics</a><a href="section.html?cat=Business">Business</a><a href="section.html?cat=Technology">Technology</a><a href="section.html?cat=Science">Science</a><a href="section.html?cat=Health">Health</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="authors.html">Our journalists</a><a href="contact.html">Contact &amp; news tips</a><a href="faq.html">FAQ</a><a href="subscribe.html">Subscribe</a></div>
+<div><h4>Reader</h4><a href="dashboard.html">My Signal dashboard</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="live.html">Live coverage</a><a href="section.html">All stories</a></div>
+</div><div class="base"><span>© 2026 DailySignal Media Ltd. All rights reserved.</span><span>Corrections policy · Ethics code · Privacy · Terms</span></div></div></footer>
+<div class="modal-bg" id="searchModal"><div class="modal"><h2 style="font-family:var(--serif);margin-top:0">Search DailySignal</h2>
+<form id="searchForm" class="searchbar" style="margin:0"><input id="searchInput" placeholder="Try ‘climate’, ‘marathon’, ‘AI’…" aria-label="Search"><button class="btn" type="submit">Search</button></form>
+<p class="small muted" style="margin-top:14px">Popular: <a href="section.html?q=climate">climate</a> · <a href="section.html?q=AI">AI</a> · <a href="section.html?q=cities">cities</a> · <a href="section.html?q=health">health</a></p></div></div>
+<script src="data.js"></script><script src="app.js"></script><script>
+function render(){const f=store.get('following',[]);
+ $('#authorGrid').innerHTML=DS_AUTHORS.map(a=>`<article class="panel"><div style="display:flex;gap:14px;align-items:center">
+ <span class="avatar" style="width:56px;height:56px;font-size:1.15rem">${a.name.split(' ').map(x=>x[0]).join('')}</span>
+ <div><h3 style="margin:0;font-family:var(--serif)">${a.name}</h3><span class="small muted">${a.role} · ${a.count} stories</span></div></div>
+ <p class="muted">${a.beat}</p><div style="display:flex;gap:10px"><button class="btn small ${f.includes(a.name)?'ghost':''}" data-follow="${a.name}">${f.includes(a.name)?'Following ✓':'Follow'}</button>
+ <a class="btn small ghost" href="section.html?q=${encodeURIComponent(a.name.split(' ')[0])}">Latest stories</a></div></article>`).join('');
+ $$('[data-follow]').forEach(b=>b.onclick=()=>{let fl=store.get('following',[]);const n=b.dataset.follow;
+  fl=fl.includes(n)?fl.filter(x=>x!==n):[...fl,n];store.set('following',fl);render();
+  toast(fl.includes(n)?('Following '+n):('Unfollowed '+n))})}
+render();
+</script></body></html>

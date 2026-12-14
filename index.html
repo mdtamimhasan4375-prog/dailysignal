@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Front Page — DailySignal</title><meta name="description" content="Breaking news, analysis and features from DailySignal — independent journalism, updated around the clock.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23b3001b'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Georgia' font-weight='bold'>D</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topstrip"><div class="wrap"><span id="todayDate"></span>
+<span><b>DSEX</b> 6,482.17 <span class="up">▲ 1.24%</span> &nbsp; <b>USD/BDT</b> 119.50 <span class="down">▼ 0.08%</span> &nbsp; <b>Gold</b> $2,914 <span class="up">▲ 0.42%</span></span>
+<span>🌤️ Dhaka 28°C · Chattogram 27°C · Sylhet 25°C</span></div></div>
+<header class="masthead"><div class="wrap">
+<div class="mast-side">Independent since 2016<br>2.4 million readers daily</div>
+<div><a class="wordmark" href="index.html">Daily<span>Signal</span></a><div class="tagline">All the signal. None of the noise.</div></div>
+<div class="mast-side r"><button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+<span id="authSlot" style="display:inline-flex;gap:8px;vertical-align:top;margin-left:6px"></span></div>
+</div></header>
+<nav class="sections"><div class="wrap"><a href="index.html" class="on">Front Page</a>
+<a href="live.html" class=""><span class="live-dot"></span>Live</a><a href="section.html?cat=World" class="">World</a><a href="section.html?cat=Politics" class="">Politics</a><a href="section.html?cat=Business" class="">Business</a><a href="section.html?cat=Technology" class="">Technology</a><a href="section.html?cat=Science" class="">Science</a><a href="section.html?cat=Health" class="">Health</a><a href="section.html?cat=Sport" class="">Sport</a><a href="section.html?cat=Culture" class="">Culture</a><a href="section.html?cat=Climate" class="">Climate</a><a href="section.html?cat=Opinion" class="">Opinion</a>
+<span class="sp"></span><a href="authors.html">Authors</a><a href="dashboard.html">My Signal</a></div></nav>
+<div class="ticker"><span class="label">⚡ BREAKING</span><div class="track"><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a><a href="article.html?id=markets-rally">Markets close at record high as exporters beat forecasts</a><a href="article.html?id=vaccine-trial">Common-cold vaccine cuts infections 40% in major trial</a><a href="article.html?id=marathon-record">At 41, she ran the fastest marathon of her life</a><a href="article.html?id=deep-space">Astronomers detect the background hum of the universe</a><a href="article.html?id=river-cities">River cities are rewriting how millions live with water</a></div></div>
+<main class="wrap">
+<div class="hero-grid">
+<div class="lead" id="leadStory"></div>
+<div class="side-col"><h3 style="margin-top:0">Top stories</h3><div id="topStories"></div></div>
+<div class="side-col"><h3 style="margin-top:0">Most read</h3><div class="mostread" id="mostRead"></div></div>
+</div>
+<section class="band"><div class="wire"><h2><span class="live-dot"></span>The Wire — latest updates</h2>
+<p style="margin:0 0 8px;opacity:.85">Minute-by-minute from our newsroom. <a href="live.html" style="color:#fbbf24;font-weight:800">Follow live coverage →</a></p>
+<div id="wireList"></div></div></section>
+<section class="band" style="padding-top:6px"><div class="sec-head"><div><h2>World &amp; Politics</h2><p>Power, policy and the places reshaping both.</p></div><a class="btn ghost" href="section.html?cat=World">All world news →</a></div>
+<div class="grid3" id="worldGrid"></div></section>
+<section class="band" style="padding-top:6px"><div class="sec-head"><div><h2>Business &amp; Technology</h2><p>Markets, money and the machines changing work.</p></div><a class="btn ghost" href="section.html?cat=Business">All business →</a></div>
+<div class="grid3" id="bizGrid"></div></section>
+</main>
+<section class="band opinion"><div class="wrap"><div class="sec-head" style="border-top:0;padding-top:0"><div><h2>Opinion</h2><p>Argument, clearly labelled. Agree or argue back in the comments.</p></div><a class="btn ghost" href="section.html?cat=Opinion">All opinion →</a></div>
+<div class="grid2" id="opinionGrid"></div></div></section>
+<main class="wrap">
+<section class="band"><div class="sec-head"><div><h2>Science, Health &amp; Climate</h2><p>Evidence first, hype last.</p></div><a class="btn ghost" href="section.html?cat=Science">More science →</a></div>
+<div class="grid4" id="sciGrid"></div></section>
+<section class="band" style="padding-top:0"><div class="sec-head"><div><h2>Sport &amp; Culture</h2><p>The matches, the makers and the moments.</p></div><a class="btn ghost" href="section.html?cat=Sport">All sport →</a></div>
+<div class="grid3" id="sportGrid"></div></section>
+<section class="band" style="padding-top:0"><div class="grid2">
+<div class="pod"><button class="play" id="podPlay" aria-label="Play podcast">▶</button><div style="flex:1">
+<span class="eyebrow">The Signal Podcast · Daily</span><h3 style="margin:4px 0;font-family:var(--serif)">Today in 18 minutes: river cities, record markets, the cold vaccine</h3>
+<div class="progress"><i id="podBar"></i></div><span class="small muted" id="podTime">0:00 / 18:24 · Hosted by Farhana Rahman</span></div></div>
+<div class="newsletter" style="grid-template-columns:1fr"><div><span class="eyebrow">The Morning Signal</span>
+<h3 style="margin:6px 0;font-family:var(--serif);font-size:1.5rem">The five stories that matter, in your inbox by 6am</h3>
+<p class="muted" style="margin:0 0 14px">Read by 412,000 people who like their news before their notifications.</p>
+<form class="nl-form"><input type="email" placeholder="you@example.com" aria-label="Email"><button class="btn" type="submit">Get the briefing</button></form></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><div class="wordmark" style="text-align:left;color:#fff;font-size:2rem">Daily<span>Signal</span></div>
+<p>Independent journalism, reader-funded since 2016. No proprietor, no paywall games — just reporting you can check.</p>
+<form class="nl-form"><input type="email" placeholder="Email for the 6am briefing" aria-label="Email"><button class="btn" type="submit">Sign up</button></form></div>
+<div><h4>Sections</h4><a href="section.html?cat=World">World</a><a href="section.html?cat=Politics">Politics</a><a href="section.html?cat=Business">Business</a><a href="section.html?cat=Technology">Technology</a><a href="section.html?cat=Science">Science</a><a href="section.html?cat=Health">Health</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="authors.html">Our journalists</a><a href="contact.html">Contact &amp; news tips</a><a href="faq.html">FAQ</a><a href="subscribe.html">Subscribe</a></div>
+<div><h4>Reader</h4><a href="dashboard.html">My Signal dashboard</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="live.html">Live coverage</a><a href="section.html">All stories</a></div>
+</div><div class="base"><span>© 2026 DailySignal Media Ltd. All rights reserved.</span><span>Corrections policy · Ethics code · Privacy · Terms</span></div></div></footer>
+<div class="modal-bg" id="searchModal"><div class="modal"><h2 style="font-family:var(--serif);margin-top:0">Search DailySignal</h2>
+<form id="searchForm" class="searchbar" style="margin:0"><input id="searchInput" placeholder="Try ‘climate’, ‘marathon’, ‘AI’…" aria-label="Search"><button class="btn" type="submit">Search</button></form>
+<p class="small muted" style="margin-top:14px">Popular: <a href="section.html?q=climate">climate</a> · <a href="section.html?q=AI">AI</a> · <a href="section.html?q=cities">cities</a> · <a href="section.html?q=health">health</a></p></div></div>
+<script src="data.js"></script><script src="app.js"></script><script>
+const A=DS_ARTICLES,by=id=>A.find(a=>a.id===id),lead=by('river-cities');
+$('#leadStory').innerHTML=`<span class="cat ${lead.cat}">${lead.cat} · Lead story</span><h1><a href="article.html?id=${lead.id}">${lead.title}</a></h1><p class="stand">${lead.stand}</p>
+<a href="article.html?id=${lead.id}"><img src="${lead.img}" alt="${lead.alt}"></a><div class="caption">${lead.alt}. Photograph: DailySignal / Pexels</div>
+<div class="byline">By <b>${lead.author}</b>, ${lead.role} · ${ago(lead.mins)} · ${lead.read} min read · ${(lead.views/1000).toFixed(1)}k reads</div>
+<a class="btn" href="article.html?id=${lead.id}">Read the full story</a> <button class="btn ghost" data-bm="${lead.id}">☆ Save for later</button>`;
+$('#topStories').innerHTML=['chip-race','markets-rally','vaccine-trial','election-reform'].map(id=>mini(by(id),id==='chip-race')).join('');
+$('#mostRead').innerHTML=[...A].sort((a,b)=>b.views-a.views).slice(0,5).map(a=>mini(a)).join('');
+$('#wireList').innerHTML=DS_WIRE.map(w=>`<div class="wire-item"><time>${w.t}</time><a href="article.html?id=${w.id}">${w.h}</a></div>`).join('');
+const fill=(sel,cats,n)=>{$(sel).innerHTML=A.filter(a=>cats.includes(a.cat)).slice(0,n).map(artCard).join('')};
+fill('#worldGrid',['World','Politics'],3);fill('#bizGrid',['Business','Technology'],3);
+fill('#sciGrid',['Science','Health','Climate'],4);fill('#sportGrid',['Sport','Culture'],3);
+$('#opinionGrid').innerHTML=A.filter(a=>a.cat==='Opinion').map(a=>`<article class="panel"><span class="cat Opinion">Opinion</span>
+<p class="quote">“${a.stand}”</p><div style="display:flex;gap:12px;align-items:center"><span class="avatar">${a.author.split(' ').map(x=>x[0]).join('')}</span>
+<div><b>${a.author}</b><br><span class="small muted">${a.role}</span></div><span style="flex:1"></span><a class="btn small ghost" href="article.html?id=${a.id}">Read &amp; debate</a></div></article>`).join('');
+let playing=false,sec=0,timer=null;const total=18*60+24;
+$('#podPlay').onclick=()=>{playing=!playing;$('#podPlay').textContent=playing?'⏸':'▶';
+ if(playing){toast('Playing The Signal Podcast 🎧');timer=setInterval(()=>{sec=Math.min(total,sec+3);$('#podBar').style.width=(sec/total*100)+'%';
+  $('#podTime').textContent=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')+' / 18:24 · Hosted by Farhana Rahman';
+  if(sec>=total){clearInterval(timer);playing=false;$('#podPlay').textContent='▶';toast('Episode finished — thanks for listening')}},500)}
+ else clearInterval(timer)};
+bindBookmarks();
+</script></body></html>
